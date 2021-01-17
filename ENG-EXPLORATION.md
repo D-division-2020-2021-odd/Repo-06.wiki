@@ -3,7 +3,7 @@
 As we all know **Rangoli** is an art form, originating in the Indian subcontinent, in which patterns are created on the floor using flowers, grains, colored sand and quartz powder. It is usually made during Diwali, Sankranti and other Hindu festivals. designs are passed from one generation to other, keeping both Art and culture alive.
 Over time imagination and innovative ideas in Rangoli have been incorporated. The hospitality and tourism industries have also had their effect and Rangoli has been commercially developed in places such as five star hotels. Its traditional charm, artistry and importance remain still alive .
 
-## PERTINENT INFORMATION 
+## INFORMATION SOURCES 
 1.[computer automated writing machine](https://youtu.be/atkGcfnsK3A)
 
 we can use the above idea to make a Rangoli bot, Instead of pen/marker we can use Rangoli powder pourer. The above machine is computer automated.
