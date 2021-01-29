@@ -1,1 +1,21 @@
-Welcome to the Repo-06 wiki!
+# 2 Consceptual Design and Product Architecture
+## 2.1Establish Function
+### 1.Store rangoli
+### 2.Sprinkling Colour Property
+### 3.Identifying the colour
+### 4.Choosing the colour selected by user
+### 5.Drop pricise rangoli
+### 6.Following the instruction of user
+### 7.Indicating the empty bottles
+
+## 2.2 Function Tree
+           Design rangoli
+`storage of rangoli`  `design of rangoli`
+
+`fillingtherangoliContainers` `selectingthemoulds`
+
+`storing the moulds` `selecting the rangolicolour`
+
+`sensing` `disiguing side rangoli`
+
+          `filling the rangoli`
