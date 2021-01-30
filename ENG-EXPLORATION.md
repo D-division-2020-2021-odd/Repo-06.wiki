@@ -64,6 +64,30 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 
 ## Problem Defination version 1.3
       ### The bot should sprinke rangoli powder properly, it should take input from the user which is displayed on the screen, it must clean the floor before making rangoli design.
+
+# 2 Consceptual Design and Product Architecture
+## 2.1Establish Function
+### 1.Store rangoli
+### 2.Sprinkling Colour Property
+### 3.Identifying the colour
+### 4.Choosing the colour selected by user
+### 5.Drop pricise rangoli
+### 6.Following the instruction of user
+### 7.Indicating the empty bottles
+
+## 2.2 Function Tree
+           Design rangoli
+`storage of rangoli`  `design of rangoli`
+
+`fillingtherangoliContainers` `selectingthemoulds`
+
+`storing the moulds` `selecting the rangolicolour`
+
+`sensing` `disiguing side rangoli`
+
+          `filling the rangoli`
+
+
          
 
 
