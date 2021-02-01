@@ -44,7 +44,7 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 2. Poly colour
 3. The Rangoli should be precise.
 
-##Problem defination version 1.1
+## Problem defination version 1.1
       ###  The Rangoli bot should be automated. The rangoli should be precise, and It should perform with many colours.           
 
       
@@ -63,9 +63,9 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 3.cleaning the floor
 
 ## Problem Defination version 1.3
-      ### The bot should sprinke rangoli powder properly, it should take input from the user which is displayed on the screen, it must clean the floor before making rangoli design.
+      ###The bot should sprinke rangoli powder properly, it should take input from the user which is displayed on the screen, it must clean the floor before making rangoli design.
 
-# 2 Consceptual Design and Product Architecture
+ # 2 Consceptual Design and Product Architecture
 ## 2.1Establish Function
 ### 1.Store rangoli
 ### 2.Sprinkling Colour Property
