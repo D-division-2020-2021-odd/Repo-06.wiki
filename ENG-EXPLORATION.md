@@ -46,7 +46,7 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 
 ## Problem defination version 1.1
 
-We are going to Build a Rangoli Bot which Helps us to make Rangoli easy.Let see the Main objectives of the this Rangoli Bot.
+We are going to Build a Rangoli Bot which Helps us to design the Rangoli easy.Let see the Main objectives of the this Rangoli Bot.
  The Rangoli bot should be automated. The rangoli should be precise, and It should perform with many colours.           
 
       
