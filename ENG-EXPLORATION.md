@@ -1,12 +1,12 @@
 # RANGOLI BOT
 ## INTRODUCTION
-As we all know **Rangoli** is an art form, originating in the Indian subcontinent, in which patterns are created on the floor using flowers, grains, colored sand and quartz powder. It is usually made during Diwali, Sankranti and other Hindu festivals. designs are passed from one generation to other, keeping both Art and culture alive.
+As we all know **Rangoli** is an art form, originating in the Indian subcontinent, in which patterns are created on the floor using flowers, grains, coloured sand and quartz powder. It is usually made during Diwali, Sankranti and other Hindu festivals. Designs are passed from one generation to other, keeping both Art and culture alive.
 Over time imagination and innovative ideas in Rangoli have been incorporated. The hospitality and tourism industries have also had their effect and Rangoli has been commercially developed in places such as five star hotels. Its traditional charm, artistry and importance remain still alive .
-As a rising art form of the twenty first century, traditional forms of painting has gained acceptance as two dimensional art form, in the world of art. in spite of the creation of realistic application software for digital painting, traditional form of Rangoli is yet to be explored as a visual art form.
+As a rising art form of the twenty first century, traditional forms of painting has gained acceptance as two dimensional art form, in the world of art. In spite of the creation of realistic application software for digital painting, traditional form of Rangoli is yet to be explored as a visual art form.
 ## INFORMATION SOURCES 
-1.[computer automated writing machine](https://youtu.be/atkGcfnsK3A)
+1.[Computer automated writing machine](https://youtu.be/atkGcfnsK3A)
 
-we can use the above idea to make a Rangoli bot, Instead of pen/marker we can use Rangoli powder pourer. The above machine is computer automated.
+We can use the above idea to make a Rangoli bot, Instead of pen/marker we can use Rangoli powder pourer. The above machine is computer automated.
 
 
 2.[Remote controlled car](https://youtu.be/b867TZwyw6M) 
@@ -35,7 +35,7 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 |---|---|
 |1.Size of the bot|Maximum 3Feet|
 |2.Cost of the machine|Around 4000|
-|3.No.colours to be used|6|
+|3.No.colours to be used|2|
 |4.Automatic or Manual|Automatic|
 |5.Weight of the machine|Around 1K.G|# 1.3 identify client's objectives
 ## step 1:Prepare a list of design objectives
@@ -44,53 +44,53 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 2. Poly colour
 3. The Rangoli should be precise.
 
-## Problem defination version 1.1
+## Problem definition version 1.1
 
-We are going to Build a Rangoli Bot which Helps us to design the Rangoli easy.Let see the Main objectives of the this Rangoli Bot.
- The Rangoli bot should be automated. The rangoli should be precise, and It should perform with many colours.           
+We are going to Build a Rangoli Bot which Helps us to design the Rangoli easy. Let see the Main objectives of the this Rangoli Bot.
+ The Rangoli bot should be automated. The rangoli should be precise. It should have minimum two colours.           
 
-      
+       
 ## CONSTRAINS
 1. Budget
 2. Time limit
 3. Weight
 4. Size of the Rangoli
 
-## Problem Defination version 1.2
+## Problem Definition version 1.2
       
-We are going to Build a Rangoli Bot which Helps us to design the Rangoli easy.Let see the Main objectives of the this Rangoli Bot.The Rangoli bot should be automated. The rangoli should be precise, and It should perform with many colours.
-The budget should be around 4000rs .it should complete the design in 30 min. The weight of the machine should be around 1kg .
+We are going to build a Rangoli Bot which Helps us to design the Rangoli easy. Let see the Main objectives of the this Rangoli Bot. The Rangoli bot should be automated. The Rangoli should be precise. It should have minimum two colours.
+The budget should be around 4000rs. It should complete the design in 30 min. The weight of the machine should be around 1kg .
  The size of the Rangoli should not exceed 1.5 meter.
 
 ## Functions
 |1. Sprinkling colour properly|
 |---|
-|2. accept choice from user|
-|3.cleaning the floor|
+|2. Accept choice from user|
+|3. Cleaning the floor|
 
 
-## 1.3 Problem Defination version 
+## 1.3 Problem Definition version 
        
-We are going to Build a Rangoli Bot which Helps us to make Rangoli easy.Let see the Main objectives of the this Rangoli Bot.The Rangoli bot should be automated. The rangoli should be precise, and It should perform with many colours.
+We are going to build a Rangoli Bot which helps us to make Rangoli easy. Let us see the Main objectives of the this Rangoli Bot. The Rangoli bot should be automated. The Rangoli should be precise. It should have minimum two colours.
 The budget should be around 4000rs .it should complete the design in 30 min. The weight of the machine should be around 1kg .
  The size of the Rangoli should not exceed 1.5 meter.
-The bot should sprinke rangoli powder properly, it should take input from the user which is displayed on the screen, it must clean the floor before making rangoli design.
+The bot should sprinkle Rangoli powder properly, it should take input from the user which is displayed on the screen, it must clean the floor before making Rangoli design.
 
- # 2 Consceptual Design and Product Architecture
+ # 2 Conceptual Design and Product Architecture
 ## 2.1Establish Function
-### 1.Store rangoli
-### 2.Sprinkling Colour Property
+### 1.Store Rangoli
+### 2.Sprinkling colour properly
 ### 3.Identifying the colour
 ### 4.Choosing the colour selected by user
-### 5.Drop pricise rangoli
+### 5.Drop precise Rangoli
 ### 6.Following the instruction of user
 ### 7.Indicating the empty bottles
 
 ## 2.2 Function Tree
           
-            **`Design rangoli`**
+            **`Design Rangoli`**
 
-**`storage of rangoli`  `design of rangoli`**
+**`storage of Rangoli`  `design of Rangoli`**
 
 **`fillingtherangoliContainers        selectingthemoulds`**
 
