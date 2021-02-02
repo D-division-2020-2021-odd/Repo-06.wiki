@@ -22,7 +22,7 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 |---|---|---|
 |1.Is Rangoli bot Automatic Or Manual?| automatic|objective|
 |2.What should be size of the Rangoli bot?|3Feet|Constraints|
-|3.How many colours should be used for Drawing Rangoli?|Polycolour|Objective|
+|3.How many colours should be used for Drawing Rangoli?|dicolour|Objective|
 |4.What should be the Budget of the Rangoli Bot?|4000Rupees|Constraints|
 |5.What should be the time limit for|30minutes|Constraints|
 |6.what should be the Time limit for project?|3months|Constraints|
@@ -40,16 +40,17 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 |5.Weight of the machine|Around 1K.G|# 1.3 identify client's objectives
 ## step 1:Prepare a list of design objectives
 ## OBJECTIVES
-1. Rangoli Bot isAutomatically.
-2. It is dicolour.
+1. Rangoli Bot is Automatically.
+2. It Should Ecofriendly.
 3. The Rangoli should be precise.
-4. Rangoli Bot is Portable
-5. It is should Work Properl;y
+4. Rangoli Bot is Portable.
+5. It should Work Properly.
 
 ## Problem definition version 1.1
 
 We are going to Build a Rangoli Bot which Helps us to design the Rangoli easy. Let see the Main objectives of the this Rangoli Bot.
- The Rangoli bot should be automated. The rangoli should be precise. It should have minimum two colours.           
+ The Rangoli bot should be automated. The rangoli should be precise. It should have minimum two colours and another one important 
+ it should be Portable. Rangoli bot should work properly.and Maintainance to be done in the Rangoli Bot.            
 
        
 ## CONSTRAINS
@@ -58,26 +59,25 @@ We are going to Build a Rangoli Bot which Helps us to design the Rangoli easy. L
 2. The Rangoli Bot Should Work for 30 minutes.
 3. The weight of the  Rangoli bot should be around 1 kg.
 4. Size of the Rangoli should Around 1.5 meter.
-5. 
+5. It should contains 2 Rangoli colours
+
 ## Problem Definition version 1.2
       
-We are going to build a Rangoli Bot which Helps us to design the Rangoli easy. Let see the Main objectives of the this Rangoli Bot. The Rangoli bot should be automated. The Rangoli should be precise. It should have minimum two colours.
-The budget should be around 4000rs. It should complete the design in 30 min. The weight of the machine should be around 1kg .
- The size of the Rangoli should not exceed 1.5 meter.
+We are going to build a Rangoli Bot which Helps us to design the Rangoli easy. Let see the Main objectives of the this Rangoli Bot. The Rangoli bot should be automated. The Rangoli should be precise. It should have minimum two colours.and another one important it should be Portable. Rangoli bot should work properly.The budget should be around 4000rs. It should complete the design in 30 min. The weight of the machine should be around 1kg .The size of the Rangoli should not exceed 1.5 meter.It contains Only 2 Rangoli colours
 
 ## Functions
-|1. Sprinkling colour properly|
-|---|
-|2. Accept choice from user|
-|3. Cleaning the floor|
+
+1. Sprinkling colour properly
+2. Accept choice from user
+3. Cleaning the floor
+4. Follow the instruction Given By User
+5. 
 
 
-## 1.3 Problem Definition version 
+## Problem Definition version 1.3
        
-We are going to build a Rangoli Bot which helps us to make Rangoli easy. Let us see the Main objectives of the this Rangoli Bot. The Rangoli bot should be automated. The Rangoli should be precise. It should have minimum two colours.
-The budget should be around 4000rs .it should complete the design in 30 min. The weight of the machine should be around 1kg .
- The size of the Rangoli should not exceed 1.5 meter.
-The bot should sprinkle Rangoli powder properly, it should take input from the user which is displayed on the screen, it must clean the floor before making Rangoli design.
+We are going to build a Rangoli Bot which helps us to make Rangoli easy. Let us see the Main objectives of the this Rangoli Bot. The Rangoli bot should be automated. The Rangoli should be precise. It should have minimum two colours.The budget should be around 4000rs .it should complete the design in 30 min. The weight of the machine should be around 1kg .The size of the Rangoli should not exceed 1.5 meter.The bot should sprinkle Rangoli powder properly, it should take input from the user which is displayed on the screen, it must clean the floor before making Rangoli design. Rangoli bot should follow the instruction given by user.It should complete the design in 30 min. The weight of the machine should be around 1kg .The size of the Rangoli should not exceed 1.5 meter.It contains Only 2 Rangoli colours
+
 
  # 2 Conceptual Design and Product Architecture
 ## 2.1Establish Function
