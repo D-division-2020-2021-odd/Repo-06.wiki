@@ -63,11 +63,13 @@ The budget should be around 4000rs .it should complete the design in 30 min. The
  The size of the Rangoli should not exceed 1.5 meter.
 
 ## Functions
-1. Sprinkling colour properly
-2. accept choice from user
-3. cleaning the floor
+|1. Sprinkling colour properly|
+|---|
+|2. accept choice from user|
+|3.cleaning the floor|
 
-## Problem Defination version 1.3
+
+## 1.3 Problem Defination version 
        
 We are going to Build a Rangoli Bot which Helps us to make Rangoli easy.Let see the Main objectives of the this Rangoli Bot.The Rangoli bot should be automated. The rangoli should be precise, and It should perform with many colours.
 The budget should be around 4000rs .it should complete the design in 30 min. The weight of the machine should be around 1kg .
@@ -86,17 +88,17 @@ The bot should sprinke rangoli powder properly, it should take input from the us
 
 ## 2.2 Function Tree
           
-            Design rangoli
+            `Design rangoli`
 
-storage of rangoli`  `design of rangoli`
+`storage of rangoli`  `design of rangoli`
 
-fillingtherangoliContainers` `selectingthemoulds
-`
-`storing the moulds` `selecting the rangolicolour
-`
-sensing` `disiguing side rangoli
-`
-filling the rangoli`
+`fillingtherangoliContainers        selectingthemoulds`
+
+`storingthemoulds``selectingtherangolicolour`
+
+   `sensing`    `disiguing side rangoli`
+
+                 `filling the rangoli`
 
 
          
