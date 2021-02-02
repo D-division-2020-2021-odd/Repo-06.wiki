@@ -65,7 +65,7 @@ The budget should be around 4000rs .it should complete the design in 30 min. The
 ## Functions
 1. Sprinkling colour properly
 2. accept choice from user
-3.cleaning the floor
+3. cleaning the floor
 
 ## Problem Defination version 1.3
        
