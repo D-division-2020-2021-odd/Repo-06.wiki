@@ -20,7 +20,7 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 # 1.1Question and answer
 |Question such as|Answer|Objective/function/constraints
 |---|---|---|
-|1.Autimatic/manual| automatic|objective|
+|1.Is Rangoli| automatic|objective|
 |2.Size|3Feet|Constraints|
 |3.Rangoli colour|Polycolour|Objective|
 |4.Budget|4000Rupees|Constraints|
