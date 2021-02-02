@@ -88,17 +88,17 @@ The bot should sprinkle Rangoli powder properly, it should take input from the u
 
 ## 2.2 Function Tree
           
-            **`Design Rangoli`**
+                             **`Design Rangoli`**
 
-**`storage of Rangoli`  `design of Rangoli`**
+**`storage of Rangoli`                                 `design of Rangoli`**
 
-**`fillingtherangoliContainers        selectingthemoulds`**
+**`fillingtherangoliContainers                          selectingthemoulds`**
 
-**`storingthemoulds``selectingtherangolicolour`**
+**`storingthemoulds`                                   `selectingtherangolicolour`**
 
-   **`sensing`    `disiguing side rangoli`**
+**`sensing`                                            `disiguing side rangoli`**
 
-                 **`filling the rangoli`**
+                                                     **`filling the rangoli`**
 
 
          
