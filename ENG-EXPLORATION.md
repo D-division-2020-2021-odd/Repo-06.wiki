@@ -20,16 +20,16 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 # 1.1Question and answer
 |Question such as|Answer|Objective/function/constraints
 |---|---|---|
-|1.Is Rangoli| automatic|objective|
-|2.Size|3Feet|Constraints|
-|3.Rangoli colour|Polycolour|Objective|
-|4.Budget|4000Rupees|Constraints|
-|5.Time-limit|30minutes|Constraints|
-|6.Time limit for project|3months|Constraints|
-|7.weight|1K.G|Constraints|
-|8.Battery backup|4 days|Constraints|
-|9.Cleaning System|yes|Function|
-|10.Stock Sensor|Yes|Function|
+|1.Is Rangoli bot Automatic Or Manual?| automatic|objective|
+|2.What should be size of the Rangoli bot?|3Feet|Constraints|
+|3.How many colours should be used for Drawing Rangoli?|Polycolour|Objective|
+|4.What should be the Budget of the Rangoli Bot?|4000Rupees|Constraints|
+|5.What should be the time limit for|30minutes|Constraints|
+|6.what should be the Time limit for project?|3months|Constraints|
+|7.what should be the weight ofbot?|1K.G|Constraints|
+|8.what should be the Battery backup of bot?|4 days|Constraints|
+|9.it contains Cleaning System?|yes|Function|
+|10.it will be consist of any Stock Sensor?|Yes|Function|
 # 1.2Obtain The Information Through Basic Survey And Customer Interaction And Arrive At Requirements
 |Observation and Lit. Survey|Requirements|
 |---|---|
@@ -40,9 +40,11 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 |5.Weight of the machine|Around 1K.G|# 1.3 identify client's objectives
 ## step 1:Prepare a list of design objectives
 ## OBJECTIVES
-1. Automatically
-2. Poly colour
+1. Rangoli Bot isAutomatically.
+2. It is dicolour.
 3. The Rangoli should be precise.
+4. Rangoli Bot is Portable
+5. It is should Work Properl;y
 
 ## Problem definition version 1.1
 
@@ -51,11 +53,12 @@ We are going to Build a Rangoli Bot which Helps us to design the Rangoli easy. L
 
        
 ## CONSTRAINS
-1. Budget
-2. Time limit
-3. Weight
-4. Size of the Rangoli
 
+1. Budget is Around 4000
+2. The Rangoli Bot Should Work for 30 minutes.
+3. The weight of the  Rangoli bot should be around 1 kg.
+4. Size of the Rangoli should Around 1.5 meter.
+5. 
 ## Problem Definition version 1.2
       
 We are going to build a Rangoli Bot which Helps us to design the Rangoli easy. Let see the Main objectives of the this Rangoli Bot. The Rangoli bot should be automated. The Rangoli should be precise. It should have minimum two colours.
