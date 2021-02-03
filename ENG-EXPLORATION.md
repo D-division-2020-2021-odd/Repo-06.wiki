@@ -43,11 +43,12 @@ we can use sensors to move the bot along certain  directions as shown in the abo
 |5.Weight of the machine|Around 1K.G|# 1.3 identify client's objectives
 ## step 1:Prepare a list of design objectives
 ## OBJECTIVES
-1. Rangoli Bot is Automatically.
-2. It Should Ecofriendly.
+1. Rangoli Bot is automatic.
+2. It should be eco-friendly.
 3. The Rangoli should be precise.
-4. Rangoli Bot is Portable.
-5. It should Work Properly.
+4. Rangoli Bot is portable.
+5.Rangoli Bot should be user friendly.
+
 
 ## Problem definition version 1.1
 
@@ -62,18 +63,19 @@ We are going to Build a Rangoli Bot which Helps us to design the Rangoli easy. L
 2. The Rangoli Bot Should Work for 30 minutes.
 3. The weight of the  Rangoli bot should be around 1 kg.
 4. Size of the Rangoli should Around 1.5 meter.
-5. It should contains 2 Rangoli colours
+5. It should contain 2 Rangoli colours
 
 ## Problem Definition version 1.2
       
-We are going to build a Rangoli Bot which Helps us to design the Rangoli easy. Let see the Main objectives of the this Rangoli Bot. The Rangoli bot should be automated. The Rangoli should be precise. It should have minimum two colours.and another one important it should be Portable. Rangoli bot should work properly.The budget should be around 4000rs. It should complete the design in 30 min. The weight of the machine should be around 1kg .The size of the Rangoli should not exceed 1.5 meter.It contains Only 2 Rangoli colours
+We are going to build a Rangoli Bot which Helps us to design the Rangoli easy. Let see the Main objectives of the this Rangoli Bot. The Rangoli bot should be automated. The Rangoli should be precise. It should have minimum two colours. and another one important it should be Portable. Rangoli bot should work properly. The budget should be around 4000rs. It should complete the design in 30 min. The weight of the machine should be around 1kg .The size of the Rangoli should not exceed 1.5 meter. It contains Only 2 Rangoli colours
 
 ## Functions
 
-1. Sprinkling colour properly
-2. Accept choice from user
-3. Cleaning the floor
-4. Follow the instruction Given By User
+1. It must sprinkle colour properly.
+2. Accept choice from user.
+3. It should clean the floor.
+4. It has to follow the instruction given by user.
+5. It should ensure to keep the containers tight.
  
 
 ## Problem Definition version 1.3
