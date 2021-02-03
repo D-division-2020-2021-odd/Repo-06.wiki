@@ -92,27 +92,3 @@ We are going to build a Rangoli Bot which helps us to make Rangoli easy. Let us 
 ### 5.Drop precise Rangoli
 ### 6.Following the instruction of user
 ### 7.Indicating the empty bottles
-
-## 2.2 Function Tree
-          
-                             **`Design Rangoli`**
-
-**`storage of Rangoli`                                 `design of Rangoli`**
-
-**`fillingtherangoliContainers                          selectingthemoulds`**
-
-**`storingthemoulds`                                   `selectingtherangolicolour`**
-
-**`sensing`                                            `disiguing side rangoli`**
-
-                                                     **`filling the rangoli`**
-
-
-         
-
-
-
-
-
-
-
