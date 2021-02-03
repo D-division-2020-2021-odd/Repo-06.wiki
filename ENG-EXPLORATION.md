@@ -74,8 +74,7 @@ We are going to build a Rangoli Bot which Helps us to design the Rangoli easy. L
 2. Accept choice from user
 3. Cleaning the floor
 4. Follow the instruction Given By User
-5. 
-
+ 
 
 ## Problem Definition version 1.3
        
