@@ -15,8 +15,11 @@ The above remote control car is just for kids to play, but we can use this to ma
 
 
 3.[Rangoli making bot](https://youtu.be/9_7SrxoPC8s)
-
 we can use sensors to move the bot along certain  directions as shown in the above video to make a Rangoli design. the Rangoli making bot is making its way along the black Tisco cape/lining.
+
+![](http://1.bp.blogspot.com/-wSH5-uQlTjw/VUNBHvhJ2II/AAAAAAAAAE0/QIFdUu6nK5g/s1600/20150501_141455.jpg)
+
+
 # 1.1Question and answer
 |Question such as|Answer|Objective/function/constraints
 |---|---|---|
