@@ -1,1 +1,0 @@
-![](https://github.com/D-division-2020-2021-odd/Repo-06/commit/18b2aa62e8160685453ae1b4f69762a77fe6f050)
