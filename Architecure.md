@@ -5,11 +5,8 @@
 ![](https://github.com/D-division-2020-2021-odd/Repo-06/blob/main/1612502553887.jpg)
 
 ## Bill of materials
-|---|---|
 |Required Item|amount|
 |---|---|
-|Arduino|500-700|
-|---|---|
-|DC motor|80-110|
-|---|---|
-|Wheels|300-500|
+|Arduino|Rs.500-700|
+|DC motor|Rs.80-110|
+|Wheels|Rs.300-500|
