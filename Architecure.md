@@ -9,4 +9,13 @@
 |---|---|
 |Arduino|Rs.500-700|
 |DC motor|Rs.80-110|
-|Wheels|Rs.300-500|
+|Wheels|Rs.200-300|
+|2200mAh battery|150-200|
+|H-bridgeL298|150-300|
+|Servo motor|500-600|
+|                |          |
+|               |           |
+|               |         |
+|            |         |
+|               |        |
+
