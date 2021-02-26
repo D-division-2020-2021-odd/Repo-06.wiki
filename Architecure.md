@@ -13,9 +13,9 @@
 |2200mAh battery|150-200|
 |H-bridgeL298|150-300|
 |Servo motor|500-600|
-|Rods for height|4*   |
-|Rods for length|2*       |
-|sensor|2*       |
-|container|2*         |
-|moulds|3*    |
+|Vertical Rods|42 cm, 1.5cm thick diameter|
+|Horizontal Rods|24cm height,1.5cm thick diameter|
+|Sensor|Rs.50|
+|Container|Rs.150|
+|Stencils|Rs.50|
 
