@@ -13,9 +13,9 @@
 |2200mAh battery|150-200|
 |H-bridgeL298|150-300|
 |Servo motor|500-600|
-|                |          |
-|               |           |
-|               |         |
-|            |         |
-|               |        |
+|Rods for height|4*   |
+|Rods for length|2*       |
+|sensor|2*       |
+|container|2*         |
+|moulds|3*    |
 
