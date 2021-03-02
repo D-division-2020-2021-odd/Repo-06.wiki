@@ -7,15 +7,15 @@
 ## Bill of materials
 |Required Item|amount|
 |---|---|
-|Arduino|Rs.500-700|
-|DC motor|Rs.80-110|
-|Wheels|Rs.200-300|
-|2200mAh battery|150-200|
-|H-bridgeL298|150-300|
-|Servo motor|500-600|
+|Arduino|Rs.500-700*1|
+|DC motor|Rs.80-110*6|
+|Wheels|Rs.200-300*4|
+|2200mAh battery|Rs.150-200*1|
+|H-bridgeL298|Rs.150-300|
+|Relay Board|Rs.90*6|
 |Vertical Rod|Rs.38*4|
 |Horizontal Rods|Rs.22*4|
-|Sensor|Rs.50|
-|Container|Rs.150|
-|Stencils|Rs.50|
+|Sensor|Rs.50*3|
+|Container|Rs.150*2|
+|Stencils|Rs.50*3|
 
