@@ -207,6 +207,7 @@ REFERENCES:
 3.	http://www.arduino.cc/en/Main/ArduinoBoardUno
 4.	http://www.arduino.cc/en/Tutorial/HomePage
 # Functional Tree
+![](https://github.com/D-division-2020-2021-odd/Repo-06/blob/main/2021-02-03%20(7).png)
 
 
 ** # Functional Clustering
